@@ -1,16 +1,14 @@
-## Hi there 👋
+### Hi, I'm GMM 👋
 
-<!--
-**min-k-ai/min-k-ai** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm a second-year **BSc. Computer Science** student interested in **Software Engineering**, object-oriented design, and database systems.
 
-Here are some ideas to get you started:
+#### 🛠️ Technical Skills
+- **Languages:** Java, C, Python, SQL
+- **Core Areas:** Object-Oriented Programming (OOP), Data Structures & Algorithms, Relational Database Design & Documentation
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+#### 📂 Featured Projects
+- **[Java OOP Coursework](./java-oop-projects):** Object-oriented applications modeling real-world calculations and modular class structures.
+- **[Relational Database System Design](./database-system-design):** Full system documentation, entity-relationship modeling, and schema design for a [e.g., school/inventory/library] management system.
+
+#### 📫 Connect with Me
+- **Email:** park.taemin.k@gmail.com
